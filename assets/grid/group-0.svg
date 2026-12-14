@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="58" viewBox="0 0 960 58" role="img"><title>AI + MACHINE LEARNING — 3 repos</title>
+<defs><pattern id="flag" width="24" height="24" patternUnits="userSpaceOnUse"><path fill="#ffefd6" d="M0 0h12v12H0zM12 12h12v12H12z"/></pattern>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#362051"/><stop offset=".47" stop-color="#f04d61"/><stop offset=".83" stop-color="#ffae52"/><stop offset="1" stop-color="#ffdf89"/></linearGradient>
+<clipPath id="frame"><rect width="960" height="58" rx="0"/></clipPath></defs>
+<g clip-path="url(#frame)" font-family="DejaVu Sans Mono,Consolas,monospace" fill="#fff1d9"><rect width="960" height="58" fill="#151522"/><path fill="#ff6356" d="M33 18h13l5 5h14v22H33Z"/><path fill="#151522" d="M36 21h9l5 5h12v16H36Z"/><rect x="35" y="28" width="28" height="3" fill="#ff6356"/><text x="82" y="41" font-size="21" fill="#ff6356" font-weight="700">AI + MACHINE LEARNING</text><text x="817" y="40" font-size="19" fill="#bebbd1" font-weight="700">3 repos</text></g></svg>

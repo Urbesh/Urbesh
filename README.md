@@ -8,14 +8,19 @@ I’m learning deep learning and building end-to-end data pipelines. I’d love 
 
 <img src="assets/stats.svg" width="100%" alt="Public GitHub stats on 14 Dec 2026. 8 repositories, 210 indexed commits, 0 stars, 1 pull request and 5 followers. Current streak 1 day, longest streak 9 days.">
 
-## 🏁 Starting grid
-
-| Grid | Project | What it does |
-| :--: | :-- | :-- |
-| `01` | [Car Price Prediction](https://github.com/Urbesh/Car-Price-Prediction) | Estimates a car’s price from details like make, model, year and mileage. |
-| `02` | [Offline Study RAG](https://github.com/Urbesh/offline-study-rag) | Searches lecture transcripts locally and returns answers with video timestamps. |
-| `03` | [Brick Breaker](https://github.com/Urbesh/Brick_Breaker) | A Python arcade game where you bounce a ball off a paddle to clear bricks. |
-| `04` | [Web Dev Projects](https://github.com/Urbesh/web-dev-projects) | A collection of my web development projects. |
+<p>
+<img src="assets/grid/start.svg" width="100%" alt="Starting Grid — 7 public projects"><br>
+<img src="assets/grid/group-0.svg" width="100%" alt="AI + MACHINE LEARNING — 3 repos"><br>
+<a href="https://github.com/Urbesh/Car-Price-Prediction"><img src="assets/grid/Car-Price-Prediction.svg" width="100%" alt="01 Car Price Prediction — Python, Nov 2025. Estimates car prices from make, model, year and mileage."></a><br>
+<a href="https://github.com/Urbesh/offline-study-rag"><img src="assets/grid/offline-study-rag.svg" width="100%" alt="02 Offline Study RAG — Python, May 2026. Answers lecture questions offline and links to video timestamps."></a><br>
+<a href="https://github.com/Urbesh/Python_ML"><img src="assets/grid/Python_ML.svg" width="100%" alt="03 Python ML — Jupyter, Sep 2025. Notebooks covering Python fundamentals and data analysis for ML."></a><br>
+<img src="assets/grid/group-3.svg" width="100%" alt="PYTHON TOOLS + GAMES — 2 repos"><br>
+<a href="https://github.com/Urbesh/Small_Python_projects"><img src="assets/grid/Small_Python_projects.svg" width="100%" alt="04 Small Python Projects — Python, Mar 2026. A file organizer, a password manager and a water reminder."></a><br>
+<a href="https://github.com/Urbesh/Brick_Breaker"><img src="assets/grid/Brick_Breaker.svg" width="100%" alt="05 Brick Breaker — Python, Mar 2024. Bounce the ball off your paddle to clear the bricks."></a><br>
+<img src="assets/grid/group-5.svg" width="100%" alt="WEB DEVELOPMENT — 2 repos"><br>
+<a href="https://github.com/Urbesh/web-dev-projects"><img src="assets/grid/web-dev-projects.svg" width="100%" alt="06 Web Dev Projects — HTML / CSS / JS, Oct 2024. Browser apps for notes, quizzes, weather and daily tasks."></a><br>
+<a href="https://github.com/Urbesh/Urbesh_Wesite"><img src="assets/grid/Urbesh_Wesite.svg" width="100%" alt="07 Portfolio Website — HTML, Mar 2024. My personal portfolio site."></a>
+</p>
 
 [All repositories ↗](https://github.com/Urbesh?tab=repositories) · [Current GitHub activity ↗](https://github.com/Urbesh?tab=overview#year-list-container)
 
