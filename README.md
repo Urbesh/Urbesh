@@ -4,7 +4,9 @@ I’m **Urbesh**. I build machine learning projects in Python. My first scikit-l
 
 I’m learning deep learning and building end-to-end data pipelines. I’d love to collaborate on predictive modeling or analytics.
 
-<a href="https://github.com/Urbesh?tab=overview#year-list-container"><img src="assets/activity.svg" width="100%" alt="GitHub snapshot, 14 Dec 2025 to 14 Dec 2026 • 32 contributions on 10 active days • 8 public repositories"></a>
+<a href="https://github.com/Urbesh?tab=overview#year-list-container"><img src="assets/activity.svg" width="100%" alt="GitHub snapshot, 14 Dec 2025 to 14 Dec 2026 • 36 contributions on 10 active days • 8 public repositories"></a>
+
+<img src="assets/stats.svg" width="100%" alt="Public GitHub stats on 14 Dec 2026. 8 repositories, 210 indexed commits, 0 stars, 1 pull request and 5 followers. Current streak 1 day, longest streak 9 days.">
 
 ## 🏁 Starting grid
 
