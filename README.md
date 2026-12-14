@@ -1,16 +1,29 @@
-# 💫 About Me:
-🧠 I’m currently working on<br><br>Building personal projects in Machine Learning, Data Analysis, and Data Science to sharpen my practical skills.<br><br>🤝 I’m looking to collaborate on<br><br>ML and data-driven projects, especially anything involving predictive modeling or analytics.<br><br>🆘 I’m looking for help with<br><br>Advanced ML concepts, model optimization, and deployment workflows.<br><br>🌱 I’m currently learning<br><br>Deep learning fundamentals, Python data pipelines, and end-to-end ML project structure.<br><br>💬 Ask me about<br><br>Data preprocessing, model building, project ideas, or anything related to CSE-AIML.<br><br>⚡ Fun fact<br><br>I’ve played FC 25 for over 700 hours—yes, really!
+<img src="assets/driver.svg" width="100%" alt="Urbesh Mondal • Machine learning and data science • Pixel racing car at sunset">
 
+I’m **Urbesh**. I build machine learning projects in Python. My first scikit-learn project estimated car prices. Now I’m working on a study tool that answers questions about recorded lectures and points you to the right timestamp, even offline.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/flawlessuuu) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/urbesh-mondal-41956636b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:urbeshmondal@gmail.com) 
+I’m learning deep learning and building end-to-end data pipelines. I’d love to collaborate on predictive modeling or analytics.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://nirzak-streak-stats.vercel.app/?user=Urbesh&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api?username=Urbesh&theme=dracula&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Urbesh&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<a href="https://github.com/Urbesh?tab=overview#year-list-container"><img src="assets/activity.svg" width="100%" alt="GitHub snapshot, 14 Dec 2025 to 14 Dec 2026 • 32 contributions on 10 active days • 8 public repositories"></a>
 
----
-[![](https://visitcount.itsvg.in/api?id=Urbesh&icon=0&color=9)](https://visitcount.itsvg.in)
+## 🏁 Starting grid
+
+| Grid | Project | What it does |
+| :--: | :-- | :-- |
+| `01` | [Car Price Prediction](https://github.com/Urbesh/Car-Price-Prediction) | Estimates a car’s price from details like make, model, year and mileage. |
+| `02` | [Offline Study RAG](https://github.com/Urbesh/offline-study-rag) | Searches lecture transcripts locally and returns answers with video timestamps. |
+| `03` | [Brick Breaker](https://github.com/Urbesh/Brick_Breaker) | A Python arcade game where you bounce a ball off a paddle to clear bricks. |
+| `04` | [Web Dev Projects](https://github.com/Urbesh/web-dev-projects) | A collection of my web development projects. |
+
+[All repositories ↗](https://github.com/Urbesh?tab=repositories) · [Current GitHub activity ↗](https://github.com/Urbesh?tab=overview#year-list-container)
+
+<img src="assets/garage.svg" width="100%" alt="Data: Python, MySQL, NumPy, pandas, Matplotlib. Models: scikit-learn, PyTorch, TensorFlow, Keras. Development: Git, GitHub, HTML5, CSS.">
+
+<p align="center">
+  <strong>Team radio</strong> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/urbesh-mondal-41956636b/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:urbeshmondal@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://discord.gg/flawlessuuu">Discord</a>
+</p>
+
+<p align="center"><sub>Off the grid, I’ve logged over 700 hours in FC 25.</sub></p>
