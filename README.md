@@ -1,4 +1,4 @@
-<img src="assets/driver.svg" width="100%" alt="Urbesh Mondal • Machine learning and data science • Pixel racing car at sunset">
+<img src="assets/driver-13.svg" width="100%" alt="Urbesh Mondal • Machine learning and data science • Pixel racing car number 13 at sunset">
 
 I’m **Urbesh**. I build machine learning projects in Python. My first scikit-learn project estimated car prices. Now I’m working on a study tool that answers questions about recorded lectures and points you to the right timestamp, even offline.
 
