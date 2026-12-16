@@ -34,8 +34,12 @@ jobs:
         run: |
           if [ "${{ steps.projects.outcome }}" = "success" ]; then
             git add README.md assets/grid
+          else
+            git restore README.md
           fi
           git add assets/stats.svg
+          python3 scripts/publish_panel.py
+          git add README.md assets/pit-wall
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
