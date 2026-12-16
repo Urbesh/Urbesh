@@ -18,14 +18,24 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Discover public projects
+        id: projects
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/grid.py
+      - name: Refresh Pit Wall counters
+        if: ${{ !cancelled() }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh.py --counts-only
       - name: Publish changes
+        if: ${{ !cancelled() }}
         run: |
-          git add README.md assets/grid
+          if [ "${{ steps.projects.outcome }}" = "success" ]; then
+            git add README.md assets/grid
+          fi
+          git add assets/stats.svg
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Sync Starting Grid with public projects"
+          git commit -m "Sync Starting Grid and Pit Wall counters"
           git push origin HEAD:main

@@ -115,7 +115,7 @@ def graph(counts, current):
     return '\n'.join(out + ['</g></svg>'])
 
 
-def stats(current, longest):
+def stats(current=None, longest=None):
     user = api('users/Urbesh')
     repos = []
     while len(repos) < user['public_repos']:
@@ -136,9 +136,12 @@ def stats(current, longest):
         svg, n = re.subn(pattern, lambda m: m[1] + str(value), svg)
         if n != 1:
             raise ValueError('Unexpected stats layout')
-    replace(r'(PUBLIC  •  )[^<]+', today.strftime('%d %b %Y').upper())
+    if current is not None:
+        replace(r'(PUBLIC  •  )[^<]+', today.strftime('%d %b %Y').upper())
     for i, value in enumerate(values):
         replace(fr'(<text text-anchor="end" x="435" y="{156+36*i}"[^>]*>)[^<]+', value)
+    if current is None:
+        return svg
     for x, value in [(595, current), (816, longest)]:
         replace(fr'(translate\({x} 168\)"><text [^>]+>)[^<]+', f'{value} day' + ('s' if value != 1 else ''))
     return svg
@@ -167,4 +170,11 @@ def refresh():
 
 
 if __name__ == '__main__':
-    refresh()
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--counts-only', action='store_true')
+    if parser.parse_args().counts_only:
+        save('stats.svg', stats())
+        print('Refreshed five public counters')
+    else:
+        refresh()
