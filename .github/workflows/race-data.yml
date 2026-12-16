@@ -17,7 +17,10 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/refresh.py
+      - name: Refresh calendar and public stats
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh.py
       - name: Publish updated graphics
         run: |
           git add assets/activity.svg assets/stats.svg

@@ -2,6 +2,7 @@
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import json
+import os
 import re
 import time
 import urllib.request
@@ -12,8 +13,10 @@ today = datetime.now(timezone.utc).date()
 assets = Path('assets')
 
 
-def get(url):
+def get(url, *, token=None):
     req = urllib.request.Request(url, headers={'User-Agent': 'Urbesh-profile', 'Accept-Language': 'en'})
+    if token:
+        req.add_unredirected_header('Authorization', f'Bearer {token}')
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=30) as response:
@@ -25,7 +28,7 @@ def get(url):
 
 
 def api(path):
-    return json.loads(get('https://api.github.com/' + path))
+    return json.loads(get('https://api.github.com/' + path, token=os.getenv('GITHUB_TOKEN')))
 
 
 def calendar():
@@ -141,12 +144,27 @@ def stats(current, longest):
     return svg
 
 
-if __name__ == '__main__':
+def save(filename, svg):
+    ET.fromstring(svg)
+    target = assets / filename
+    temp = target.with_suffix('.tmp')
+    temp.write_bytes(svg.encode())
+    temp.replace(target)
+
+
+def refresh():
     data = calendar()
     current, longest = streaks(data)
-    charts = {'activity.svg': graph(data, current), 'stats.svg': stats(current, longest)}
-    for svg in charts.values():
-        ET.fromstring(svg)
-    for filename, svg in charts.items():
-        (assets / filename).write_bytes(svg.encode())
+    save('activity.svg', graph(data, current))
     print('Updated through', today, 'current streak', current, 'longest', longest)
+    try:
+        save('stats.svg', stats(current, longest))
+    except Exception as exc:
+        # Keep the last valid stats panel and allow the calendar to publish.
+        print(f'::warning::Stats refresh failed ({type(exc).__name__}). Retaining previous stats.')
+    else:
+        print('Updated public stats')
+
+
+if __name__ == '__main__':
+    refresh()
