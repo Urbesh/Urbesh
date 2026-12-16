@@ -1,0 +1,31 @@
+name: Refresh Starting Grid
+on:
+  schedule:
+    - cron: '8,23,38,53 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/grid.py
+      - .github/workflows/starting-grid.yml
+permissions:
+  contents: write
+concurrency: race-data
+jobs:
+  grid:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Discover public projects
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/grid.py
+      - name: Publish changes
+        run: |
+          git add README.md assets/grid
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync Starting Grid with public projects"
+          git push origin HEAD:main
