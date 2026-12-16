@@ -1,4 +1,6 @@
-<img src="assets/driver-13.svg" width="100%" alt="Urbesh Mondal • Machine learning and data science • Pixel racing car number 13 at sunset">
+<a href="https://urbesh.github.io/Urbesh_Wesite/"><img src="assets/driver-13.svg" width="100%" alt="Urbesh Mondal • Machine learning and data science • Pixel racing car number 13 at sunset"></a>
+
+<p align="center"><a href="https://urbesh.github.io/Urbesh_Wesite/"><img src="assets/portfolio-link.svg" width="285" alt="View my portfolio"></a></p>
 
 I’m **Urbesh**. I build machine learning projects in Python. My first scikit-learn project estimated car prices. Now I’m working on a study tool that answers questions about recorded lectures and points you to the right timestamp, even offline.
 
@@ -19,10 +21,10 @@ I’m learning deep learning and building end-to-end data pipelines. I’d love 
 <a href="https://github.com/Urbesh/Brick_Breaker"><img src="assets/grid/Brick_Breaker.svg" width="100%" alt="05 Brick Breaker — Python, Mar 2024. Bounce the ball off your paddle to clear the bricks."></a><br>
 <img src="assets/grid/group-5.svg" width="100%" alt="WEB DEVELOPMENT — 2 repos"><br>
 <a href="https://github.com/Urbesh/web-dev-projects"><img src="assets/grid/web-dev-projects.svg" width="100%" alt="06 Web Dev Projects — HTML / CSS / JS, Oct 2024. Browser apps for notes, quizzes, weather and daily tasks."></a><br>
-<a href="https://github.com/Urbesh/Urbesh_Wesite"><img src="assets/grid/Urbesh_Wesite.svg" width="100%" alt="07 Portfolio Website — HTML, Mar 2024. My personal portfolio site."></a>
+<a href="https://urbesh.github.io/Urbesh_Wesite/"><img src="assets/grid/Urbesh_Wesite.svg" width="100%" alt="07 Portfolio Website — HTML, Mar 2024. My personal portfolio site."></a>
 </p>
 
-[All repositories ↗](https://github.com/Urbesh?tab=repositories) · [Current GitHub activity ↗](https://github.com/Urbesh?tab=overview#year-list-container)
+[Portfolio source ↗](https://github.com/Urbesh/Urbesh_Wesite) · [All repositories ↗](https://github.com/Urbesh?tab=repositories) · [Current GitHub activity ↗](https://github.com/Urbesh?tab=overview#year-list-container)
 
 <img src="assets/garage.svg" width="100%" alt="Data: Python, MySQL, NumPy, pandas, Matplotlib. Models: scikit-learn, PyTorch, TensorFlow, Keras. Development: Git, GitHub, HTML5, CSS.">
 
