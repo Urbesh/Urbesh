@@ -1,35 +1,49 @@
-name: Refresh race data
+name: Refresh F1 profile
 on:
   schedule:
-    - cron: '47 1 * * *'
+    - cron: '8,23,38,53 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - .github/workflows/race-data.yml
       - scripts/refresh.py
+      - scripts/grid.py
+      - scripts/publish_panel.py
 permissions:
   contents: write
 concurrency: race-data
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 7
     steps:
       - uses: actions/checkout@v6
         with:
           ref: main
-      - name: Refresh calendar and public stats
+      - name: Refresh Starting Grid
+        id: grid
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/grid.py
+      - name: Refresh Race Data and Pit Wall
+        if: ${{ !cancelled() && steps.grid.outcome != 'skipped' }}
+        id: panels
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/refresh.py
-      - name: Publish updated graphics
+      - name: Publish available updates together
+        if: ${{ !cancelled() && steps.panels.outcome != 'skipped' }}
         run: |
-          git add assets/activity.svg assets/stats.svg
+          if [ "${{ steps.grid.outcome }}" = "success" ]; then
+            git add assets/grid
+          else
+            git restore README.md
+          fi
           python3 scripts/publish_panel.py
-          git add README.md assets/pit-wall
+          git add README.md assets/activity.svg assets/stats.svg assets/pit-wall assets/race-data
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh public GitHub race data"
+          git commit -m "Sync Race Data, Pit Wall and Starting Grid"
           git push origin HEAD:main

@@ -115,7 +115,7 @@ def graph(counts, current):
     return '\n'.join(out + ['</g></svg>'])
 
 
-def stats(current=None, longest=None):
+def counters():
     user = api('users/Urbesh')
     repos = []
     while len(repos) < user['public_repos']:
@@ -130,6 +130,10 @@ def stats(current=None, longest=None):
         return result['total_count']
     values = [user['public_repos'], search('commits?q=author:Urbesh+is:public'),
               sum(r['stargazers_count'] for r in repos), search('issues?q=author:Urbesh+is:pr+is:public'), user['followers']]
+    return values
+
+
+def stats(current, longest, values):
     svg = (assets / 'stats.svg').read_text(encoding='utf-8')
     def replace(pattern, value):
         nonlocal svg
@@ -138,7 +142,7 @@ def stats(current=None, longest=None):
             raise ValueError('Unexpected stats layout')
     if current is not None:
         replace(r'(PUBLIC  •  )[^<]+', today.strftime('%d %b %Y').upper())
-    for i, value in enumerate(values):
+    for i, value in enumerate(values or []):
         replace(fr'(<text text-anchor="end" x="435" y="{156+36*i}"[^>]*>)[^<]+', value)
     if current is None:
         return svg
@@ -156,25 +160,27 @@ def save(filename, svg):
 
 
 def refresh():
-    data = calendar()
-    current, longest = streaks(data)
-    save('activity.svg', graph(data, current))
-    print('Updated through', today, 'current streak', current, 'longest', longest)
+    errors = []
+    current = longest = values = None
     try:
-        save('stats.svg', stats(current, longest))
+        data = calendar()
+        pair = streaks(data)
+        save('activity.svg', graph(data, pair[0]))
+        current, longest = pair
+        print('Updated through', today, 'current streak', current, 'longest', longest)
     except Exception as exc:
-        # Keep the last valid stats panel and allow the calendar to publish.
-        print(f'::warning::Stats refresh failed ({type(exc).__name__}). Retaining previous stats.')
-    else:
-        print('Updated public stats')
+        errors.append('calendar')
+        print(f'::warning::Calendar unavailable ({type(exc).__name__}). Keeping previous streaks.')
+    try:
+        values = counters()
+        print('Public counters:', values)
+    except Exception as exc:
+        errors.append('counters')
+        print(f'::warning::Counters unavailable ({type(exc).__name__}). Keeping prior values.')
+    save('stats.svg', stats(current, longest, values))
+    if errors:
+        raise RuntimeError('Incomplete refresh: ' + ', '.join(errors))
 
 
 if __name__ == '__main__':
-    import argparse
-    parser = argparse.ArgumentParser()
-    parser.add_argument('--counts-only', action='store_true')
-    if parser.parse_args().counts_only:
-        save('stats.svg', stats())
-        print('Refreshed five public counters')
-    else:
-        refresh()
+    refresh()
