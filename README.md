@@ -8,7 +8,7 @@ I’m learning deep learning and building end-to-end data pipelines. I’d love 
 
 <a href="https://github.com/Urbesh?tab=overview#year-list-container"><img src="assets/race-data/4e0ef5a5b934cec9.svg" width="100%" alt="Race Data / GitHub — rolling two-year contribution calendar and current streak"></a>
 
-<img src="assets/pit-wall/218f7df0028a4b15.svg" width="100%" alt="Pit Wall — public GitHub stats, current and longest contribution streaks">
+<img src="assets/pit-wall/188f38ede08f8b6a.svg" width="100%" alt="Pit Wall — public GitHub stats, current and longest contribution streaks">
 
 <!-- starting-grid:start -->
 <p>
