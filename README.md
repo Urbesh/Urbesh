@@ -6,9 +6,9 @@ I’m **Urbesh**. I build machine learning projects in Python. My first scikit-l
 
 I’m learning deep learning and building end-to-end data pipelines. I’d love to collaborate on predictive modeling or analytics.
 
-<a href="https://github.com/Urbesh?tab=overview#year-list-container"><img src="assets/race-data/f736c55594227807.svg" width="100%" alt="Race Data / GitHub — rolling two-year contribution calendar and current streak"></a>
+<a href="https://github.com/Urbesh?tab=overview#year-list-container"><img src="assets/race-data/182fec2559b539ea.svg" width="100%" alt="Race Data / GitHub — rolling two-year contribution calendar and current streak"></a>
 
-<img src="assets/pit-wall/e6c5f394e5e5c1c2.svg" width="100%" alt="Pit Wall — public GitHub stats, current and longest contribution streaks">
+<img src="assets/pit-wall/6b8a0b7ce8c4382a.svg" width="100%" alt="Pit Wall — public GitHub stats, current and longest contribution streaks">
 
 <!-- starting-grid:start -->
 <p>
