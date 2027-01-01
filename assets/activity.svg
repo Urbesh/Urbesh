@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="510" viewBox="0 0 960 510">
-<title>258 contributions from 2024-12-29 to 2026-12-31. 2-day streak.</title>
+<title>258 contributions from 2024-12-29 to 2027-01-01. 2-day streak.</title>
 <rect width="960" height="510" rx="16" fill="#151522"/>
 <g font-family="DejaVu Sans Mono,Consolas,monospace" font-weight="bold">
 <rect x="28" y="23" width="8" height="26" rx="0" fill="#ff5148"/>
 <text x="50" y="45" font-size="24" fill="#fff1d9" text-anchor="start">RACE DATA  /  GITHUB</text>
-<text x="858" y="43" font-size="19" fill="#ffcb6b" text-anchor="end">29 DEC 2024 - 31 DEC 2026</text>
+<text x="858" y="43" font-size="19" fill="#ffcb6b" text-anchor="end">29 DEC 2024 - 01 JAN 2027</text>
 <rect x="875" y="18" width="9" height="9" rx="0" fill="#fff1d9"/>
 <rect x="875" y="36" width="9" height="9" rx="0" fill="#fff1d9"/>
 <rect x="884" y="27" width="9" height="9" rx="0" fill="#fff1d9"/>
@@ -398,7 +398,7 @@
 <rect x="900" y="183" width="13" height="13" rx="2" fill="#343247"/>
 <rect x="900" y="199" width="13" height="13" rx="2" fill="#343247"/>
 <rect x="28" y="234" width="904" height="2" rx="0" fill="#353247"/>
-<text x="23" y="278" font-size="16" fill="#ffcb6b" text-anchor="start">25→26</text>
+<text x="23" y="278" font-size="16" fill="#ffcb6b" text-anchor="start">25→27</text>
 <text x="30" y="319" font-size="16" fill="#bebbd1" text-anchor="start">Mon</text>
 <text x="30" y="351" font-size="16" fill="#bebbd1" text-anchor="start">Wed</text>
 <text x="30" y="383" font-size="16" fill="#bebbd1" text-anchor="start">Fri</text>
@@ -783,6 +783,7 @@
 <rect x="916" y="323" width="13" height="13" rx="2" fill="#343247"/>
 <rect x="916" y="339" width="13" height="13" rx="2" fill="#ff9945"/>
 <rect x="916" y="355" width="13" height="13" rx="2" fill="#ff9945"/>
+<rect x="916" y="371" width="13" height="13" rx="2" fill="#343247"/>
 <rect x="28" y="426" width="904" height="2" rx="0" fill="#353247"/>
 <text x="28" y="476" font-size="21" fill="#fff1d9" text-anchor="start">258 contributions</text>
 <text x="323" y="476" font-size="21" fill="#ffcb6b" text-anchor="start">2-day streak</text>
